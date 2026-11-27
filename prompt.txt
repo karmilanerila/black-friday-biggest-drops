@@ -1,0 +1,11 @@
+Build a NEW entry for the make.fun bounty black-friday-deal-finder-01 (Build the best real Black Friday deal finder, $250, top 20, free, no social) — a fresh angle for ROUND 2, replacing our current entry "DealHound" (R1 rank 2298/3276, 44.3% win rate, far below the paid bar).
+
+Angle: "Biggest Drops Leaderboard" — NOT a flat list. A leaderboard of real Black Friday deals ranked by biggest PERCENTAGE discount, with price verification (was / now / saving), grouped by category (Tech, TV, Gaming, Audio, Home, Kitchen, Fashion), every deal checked on Black Friday itself, 28 Nov 2026, with check time shown, plus a scam filter flagging deals whose "usual price" was inflated (compare against the recent street price).
+
+Deals must be REAL and CHECKED: research real Black Friday deals via web search and retailer listings (prices + usual prices verified from source coverage, not invented). Target 40-60 verified deals from well-known big stores. Each deal: product name, store + link, current price, usual price, % discount, check time (WIB 28 Nov 2026).
+
+Static site, neat and fast: filter by category, sort by discount, biggest saving on top. All data inline in the site files (no external fetch at load).
+
+Code rules: entrypoint main.ts at repo root, written fresh in this session and revised in at least 2 separate edit turns. All code fresh — no copying old directories, no re-typing code ever seen, never read the old repo karmilanerila/black-friday-deal-finder-01. Do NOT commit kit/ or comp.json or req.json. Repo only: entrypoint + site files + README + LICENSE. Respect MAKEFUN_OUTPUT_DIR; write directly with open/write + chmod 0644; no tempfile/mkstemp; never delete /output; stdlib only.
+
+README: 3 live make.fun badges + footer ?ref=h379tqrk. About: homepage https://make.fun/c/black-friday-deal-finder-01 + topic makefun. LICENSE: MIT + SPDX line.

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biggest Drops — Black Friday 2026 Deal Leaderboard</title>
+<meta name="description" content="Real Black Friday 2026 deals ranked by biggest percentage drop, checked on Black Friday itself. Every deal shows sale price, usual price, saving, store link and check time — plus a scam filter that flags inflated was-prices.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c1121f'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23fff8ec' font-family='Georgia' font-weight='bold'%3E%25%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <p class="kicker">BLACK FRIDAY &middot; 28 NOV 2026 &middot; CYBER MONDAY 30 NOV</p>
+  <h1>Biggest Drops</h1>
+  <p class="sub">Real Black Friday deals, ranked by the size of the drop — not by who paid to be first. Every price was checked on Black Friday morning, 28 Nov 2026, against the retailer's own listing and deal roundups. The scam filter flags was-prices that were inflated to make the discount look bigger than it is.</p>
+  <p class="checked" id="checked-line">All deals checked 28 Nov 2026, 02:00 WIB</p>
+  <div class="stats" id="stats"></div>
+</header>
+
+<nav class="filters" id="filters" aria-label="Filter by category"></nav>
+
+<section class="sortbar">
+  <label>Sort by
+    <select id="sort">
+      <option value="pct">Biggest % drop</option>
+      <option value="save">Biggest $ saving</option>
+      <option value="price">Lowest price</option>
+    </select>
+  </label>
+  <label class="flag-toggle"><input type="checkbox" id="hide-flagged"> Hide inflated was-prices</label>
+  <input id="search" type="search" placeholder="Search a product or store…" aria-label="Search deals">
+</section>
+
+<main>
+  <ol class="board" id="board"></ol>
+  <p class="empty" id="empty" hidden>No deals match that filter. Try another category.</p>
+</main>
+
+<section class="method">
+  <h2>How this board is honest</h2>
+  <ul>
+    <li><strong>Ranked by % drop.</strong> A $30 game at 57% off beats a $1,400 TV at 48% off — the leaderboard rewards the deal, not the price tag.</li>
+    <li><strong>Scam filter.</strong> <span class="tag flag-inflated-list">inflated-list</span> means the was-price is a reference/MSRP figure higher than the recent street price, so the true drop is smaller. <span class="tag flag-small-drop">small-drop</span> means the discount is real but thin. <span class="tag flag-all-time-low">all-time low</span> means the sale price is the lowest ever tracked for that product.</li>
+    <li><strong>Checked, not scraped.</strong> Prices come from retailer listings as reported by MacRumors, 9to5Mac, CNN Underscored, Popular Science, Product Bible, Polygon and The Shortcut on 27–28 Nov 2026. Prices change fast — always confirm on the store page before you buy.</li>
+    <li><strong>Fashion sales are different.</strong> Nike, adidas and Levi's run store-wide percentage sales with no single price, so they are listed as sale events with their headline percentage, not as priced deals.</li>
+  </ul>
+  <p class="fine">Biggest Drops is an independent deal finder. Prices in USD, US stores only. Links go to the retailer's store; search the product name there. Deals may sell out. Checked 28 Nov 2026, 02:00 WIB.</p>
+</section>
+
+<footer>
+  <p>Biggest Drops — Black Friday 2026 leaderboard. Built for the make.fun Black Friday deal finder bounty.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
